@@ -1,7 +1,8 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        long long big1=0,big2=0;
+        long long big1=0;
+        long long big2=0;
 
         for (int num:nums) 
         {

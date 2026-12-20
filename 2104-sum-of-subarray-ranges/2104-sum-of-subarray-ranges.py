@@ -6,7 +6,7 @@ class Solution:
             curmin=nums[i]
             curmax=nums[i]
             for j in range(i,n):
-                curmin=min(curmin,nums[j]);
-                curmax=max(curmax,nums[j]);
+                curmin=min(curmin,nums[j])
+                curmax=max(curmax,nums[j])
                 summ+=curmax-curmin
         return summ

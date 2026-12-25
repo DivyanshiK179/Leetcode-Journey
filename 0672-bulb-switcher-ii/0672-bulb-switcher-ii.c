@@ -1,0 +1,26 @@
+int flipLights(int n, int presses) {
+        if(presses==0) 
+        {
+            return 1;
+        }
+
+        int m=MIN(n,3);
+
+        if(m==1) 
+        {
+            return 2;
+        }
+        if(m==2) 
+        {
+            return presses==1?3:4;
+        }
+        if(presses==1) 
+        {
+            return 4;
+        }
+        if(presses==2) 
+        {
+            return 7;
+        }
+        return 8;
+}
